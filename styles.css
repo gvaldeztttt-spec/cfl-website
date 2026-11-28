@@ -575,6 +575,11 @@ button { color: inherit; }
   grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 1rem;
 }
+.partners-row .partner-card:last-child:nth-child(odd) {
+  grid-column: 1 / -1;
+  width: calc((100% - 3rem) / 4);
+  justify-self: center;
+}
 .partner-card {
   min-height: 160px;
   display: grid;
