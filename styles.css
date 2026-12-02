@@ -580,6 +580,9 @@ button { color: inherit; }
   width: calc((100% - 3rem) / 4);
   justify-self: center;
 }
+.partners-row .partner-card:nth-last-child(2):nth-child(4n + 1) {
+  grid-column: 2;
+}
 .partner-card {
   min-height: 160px;
   display: grid;
@@ -1374,6 +1377,7 @@ a.partner-card:hover {
  .news-layout { grid-template-columns: 1fr; }
  .signup { grid-template-columns: 1fr; }
  .partners-row { grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 720px; }
+ .partners-row .partner-card:nth-last-child(2):nth-child(4n + 1) { grid-column: auto; }
  .partners-row .partner-card:last-child:nth-child(odd) {
    grid-column: 1 / -1;
    width: calc((100% - 1rem) / 2);
