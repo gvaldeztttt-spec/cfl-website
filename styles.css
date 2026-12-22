@@ -487,10 +487,15 @@ button { color: inherit; }
 }
 .winner-card figcaption {
   display: flex;
-  align-items: baseline;
+  align-items: flex-end;
   justify-content: space-between;
   gap: 1rem;
   padding: .9rem 1rem 1rem;
+}
+.winner-meta {
+  display: grid;
+  gap: .28rem;
+  min-width: 0;
 }
 .winner-card figcaption span {
   color: var(--gold-bright);
@@ -498,6 +503,13 @@ button { color: inherit; }
   font-weight: 800;
   letter-spacing: .08em;
   text-transform: uppercase;
+}
+.winner-meta em {
+  color: var(--muted);
+  font-size: .78rem;
+  font-style: normal;
+  font-weight: 400;
+  letter-spacing: .03em;
 }
 .winner-card.is-champion { border-color: rgba(240,175,11,.45); }
 .winner-card figcaption strong {
@@ -1566,6 +1578,12 @@ a.partner-card:hover {
 @media (max-width: 820px) {
  :root { --header-h: 70px; }
  .winners-grid { grid-template-columns: 1fr; }
+ .winner-card figcaption {
+   flex-direction: column;
+   align-items: flex-start;
+   gap: .4rem;
+ }
+ .winner-card figcaption strong { text-align: left; }
  .utility-social { display: none; }
  .lang-switch { display: inline-flex; }
  .site-header {

@@ -11,7 +11,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=30" />
+  <link rel="stylesheet" href="styles.css?v=33" />
   <script>
     document.documentElement.lang = localStorage.getItem("cfl-lang") || "en";
   </script>
@@ -134,49 +134,70 @@
           <figure class="winner-card is-champion reveal">
             <img src="assets/winner-rohan-polanco.jpg" alt="Rohan Polanco, campeón WBA en la premiere CFL" loading="lazy" />
             <figcaption>
-              <span data-i18n="winner_wba_label">Campeón WBA</span>
+              <div class="winner-meta">
+                <span data-i18n="winner_wba_label">Campeón WBA</span>
+                <em data-i18n="weight_welter_147">Peso wélter · 147 lb</em>
+              </div>
               <strong>Rohan Polanco</strong>
             </figcaption>
           </figure>
           <figure class="winner-card is-champion reveal">
             <img src="assets/winner-miguel-angel-arias.jpg" alt="Miguel Angel Arias, campeón WBA en la premiere CFL" loading="lazy" />
             <figcaption>
-              <span data-i18n="winner_wba_label">Campeón WBA</span>
+              <div class="winner-meta">
+                <span data-i18n="winner_wba_label">Campeón WBA</span>
+                <em data-i18n="weight_middle_160">Peso mediano · 160 lb</em>
+              </div>
               <strong>Miguel Angel Arias</strong>
             </figcaption>
           </figure>
           <figure class="winner-card reveal">
             <img src="assets/winner-leonel-de-los-santos.jpg" alt="Leonel De Los Santos, ganador en la premiere CFL" loading="lazy" />
             <figcaption>
-              <span data-i18n="winner_label">Ganador</span>
+              <div class="winner-meta">
+                <span data-i18n="winner_label">Ganador</span>
+                <em data-i18n="weight_light_135">Peso ligero · 135 lb</em>
+              </div>
               <strong>Leonel De Los Santos</strong>
             </figcaption>
           </figure>
           <figure class="winner-card reveal">
             <img src="assets/winner-francis-frometa.jpg" alt="Francis Villar Frómeta, ganador en la premiere CFL" loading="lazy" />
             <figcaption>
-              <span data-i18n="winner_label">Ganador</span>
+              <div class="winner-meta">
+                <span data-i18n="winner_label">Ganador</span>
+                <em data-i18n="weight_superlight_140">Súper ligero · 140 lb</em>
+              </div>
               <strong>Francis Villar Frómeta</strong>
             </figcaption>
           </figure>
           <figure class="winner-card reveal">
             <img src="assets/winner-elvis-rodriguez.jpg" alt="Elvis Rodriguez, ganador en la premiere CFL" loading="lazy" />
             <figcaption>
-              <span data-i18n="winner_label">Ganador</span>
+              <div class="winner-meta">
+                <span data-i18n="winner_label">Ganador</span>
+                <em data-i18n="weight_welter_147">Peso wélter · 147 lb</em>
+              </div>
               <strong>Elvis Rodriguez</strong>
             </figcaption>
           </figure>
           <figure class="winner-card reveal">
             <img src="assets/winner-cristian-pinales.jpg" alt="Cristian Pinales, ganador en la premiere CFL" loading="lazy" />
             <figcaption>
-              <span data-i18n="winner_label">Ganador</span>
+              <div class="winner-meta">
+                <span data-i18n="winner_label">Ganador</span>
+                <em data-i18n="weight_lightheavy_175">Peso semipesado · 175 lb</em>
+              </div>
               <strong>Cristian Pinales</strong>
             </figcaption>
           </figure>
           <figure class="winner-card reveal">
             <img src="assets/winner-jose-luis-de-los-santos.jpg" alt="Jose Luis De Los Santos, ganador en la premiere CFL" loading="lazy" />
             <figcaption>
-              <span data-i18n="winner_label">Ganador</span>
+              <div class="winner-meta">
+                <span data-i18n="winner_label">Ganador</span>
+                <em data-i18n="weight_superbantam_122">Súper gallo · 122 lb</em>
+              </div>
               <strong>Jose Luis De Los Santos</strong>
             </figcaption>
           </figure>
@@ -189,21 +210,30 @@
           <figure class="winner-card reveal">
             <img src="assets/winner-ty-johnson.jpg" alt="Ty Johnson, ganador en la premiere CFL" loading="lazy" />
             <figcaption>
-              <span data-i18n="winner_label">Ganador</span>
+              <div class="winner-meta">
+                <span data-i18n="winner_label">Ganador</span>
+                <em data-i18n="weight_mma_feather">Peso pluma</em>
+              </div>
               <strong>Ty Johnson</strong>
             </figcaption>
           </figure>
           <figure class="winner-card reveal">
             <img src="assets/winner-luis-rodriguez.jpg" alt="Luis Rodriguez, ganador en la premiere CFL" loading="lazy" />
             <figcaption>
-              <span data-i18n="winner_label">Ganador</span>
+              <div class="winner-meta">
+                <span data-i18n="winner_label">Ganador</span>
+                <em data-i18n="weight_mma_fly">Peso mosca</em>
+              </div>
               <strong>Luis Rodriguez</strong>
             </figcaption>
           </figure>
           <figure class="winner-card reveal">
             <img src="assets/winner-carlos-santana.jpg" alt="Carlos Santana, ganador en la premiere CFL" loading="lazy" />
             <figcaption>
-              <span data-i18n="winner_label">Ganador</span>
+              <div class="winner-meta">
+                <span data-i18n="winner_label">Ganador</span>
+                <em data-i18n="weight_mma_light">Peso ligero</em>
+              </div>
               <strong>Carlos Santana</strong>
             </figcaption>
           </figure>
@@ -393,7 +423,7 @@
     </div>
   </footer>
 
-  <script src="i18n.js?v=21"></script>
+  <script src="i18n.js?v=22"></script>
   <script src="script.js?v=6"></script>
 </body>
 </html>
