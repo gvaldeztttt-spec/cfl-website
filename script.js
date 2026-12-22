@@ -110,6 +110,29 @@
   const COMMS_ENDPOINT =
     'https://script.google.com/macros/s/AKfycby5D7vu8tYjYH4VY-NCwSO6ECkXnbjHX5CoXrQldo_gX-V85-Wnp2p-OvGzwOQ9cRPHbg/exec';
 
+  const keepButtons = [...document.querySelectorAll('[data-keep-updated]')];
+  const headerSignup = document.querySelector('.header-signup');
+  const setHeaderSignup = (open) => {
+    if (!headerSignup) return;
+    headerSignup.hidden = !open;
+    keepButtons.forEach((btn) => btn.setAttribute('aria-expanded', String(open)));
+    if (open) headerSignup.querySelector('input[type="email"]')?.focus();
+  };
+  keepButtons.forEach((btn) => {
+    btn.addEventListener('click', (event) => {
+      event.stopPropagation();
+      setHeaderSignup(headerSignup?.hidden !== false);
+    });
+  });
+  document.addEventListener('click', (event) => {
+    if (!headerSignup || headerSignup.hidden) return;
+    if (headerSignup.contains(event.target) || event.target.closest('[data-keep-updated]')) return;
+    setHeaderSignup(false);
+  });
+  document.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape') setHeaderSignup(false);
+  });
+
   document.querySelectorAll('.signup-form').forEach((form) => {
     form.addEventListener('submit', async (event) => {
       event.preventDefault();
